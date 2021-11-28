@@ -1,0 +1,2 @@
+image::https://bay.ss13.me/lore/humanity/logo_torch.png[]
+* https://bay.ss13.me/en/Lore/Humanity/Sol/ExpeditionaryCorps/SEVTorch[Тест]
